@@ -1,17 +1,18 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-page="terms">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="theme-color" content="#0A0A0F" />
   <title>Termos de Uso — CineBlend</title>
   <meta name="description" content="Termos de Uso e Condições de Serviço do aplicativo CineBlend para Android. Regras de uso, economia de ingressos, assinaturas Google Play e propriedade intelectual." />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 108'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2300F3FF'/%3E%3Cstop offset='100%25' stop-color='%23D600FF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='108' height='108' rx='24' fill='%23050814'/%3E%3Ccircle cx='54' cy='54' r='44' fill='none' stroke='url(%23g)' stroke-width='3.5'/%3E%3Cpath d='M34 38 H70 L64 67 H40 Z' fill='none' stroke='url(%23g)' stroke-width='3.5' stroke-linejoin='round'/%3E%3Cpath d='M69 44 H77 C80 44 80 61 74 61 H66' fill='none' stroke='%23D600FF' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpath d='M42 67 H62 L69 83 H35 Z' fill='none' stroke='url(%23g)' stroke-width='3.5' stroke-linejoin='round'/%3E%3Cpolygon points='49,47 49,59 59,53' fill='none' stroke='url(%23g)' stroke-width='3' stroke-linejoin='round'/%3E%3Ccircle cx='52' cy='76' r='3.5' fill='none' stroke='%2300F3FF' stroke-width='2.5'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 108'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23D600FF'/%3E%3Cstop offset='100%25' stop-color='%239D7AFF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='108' height='108' rx='24' fill='%23050814'/%3E%3Ccircle cx='54' cy='54' r='44' fill='none' stroke='url(%23g)' stroke-width='3.5'/%3E%3Cpath d='M34 38 H70 L64 67 H40 Z' fill='none' stroke='url(%23g)' stroke-width='3.5' stroke-linejoin='round'/%3E%3Cpath d='M69 44 H77 C80 44 80 61 74 61 H66' fill='none' stroke='%2300F3FF' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpath d='M42 67 H62 L69 83 H35 Z' fill='none' stroke='url(%23g)' stroke-width='3.5' stroke-linejoin='round'/%3E%3Cpolygon points='49,47 49,59 59,53' fill='none' stroke='url(%23g)' stroke-width='3' stroke-linejoin='round'/%3E%3Ccircle cx='52' cy='76' r='3.5' fill='none' stroke='%23D600FF' stroke-width='2.5'/%3E%3C/svg%3E" />
   <style>
-    /* Paleta oficial do CineBlend (ui/theme/Color.kt — Material Design 3 Dark Neon) */
+    /* Paleta oficial do CineBlend (ui/theme/Color.kt — Material Design 3)
+       Diferencial visual desta página (Termos de Uso): assinatura Magenta / Violeta Neon */
     :root {
       --primary: #00F3FF;
-      --on-primary: #000000;
+      --on-primary: #001F24;
       --primary-container: #004F58;
       --on-primary-container: #97F0FF;
 
@@ -25,20 +26,64 @@
       --tertiary-container: #2B1B5E;
       --on-tertiary-container: #E3D8FF;
 
+      /* Assinatura exclusiva da página de Termos de Uso */
+      --page-accent: #D600FF;
+      --page-on-accent: #FFFFFF;
+      --page-accent-container: #380B4A;
+      --page-on-accent-container: #FBD7FF;
+      --page-accent-border: rgba(214, 0, 255, 0.42);
+
       --bg: #0A0A0F;
       --on-bg: #F2F4F8;
       --surface: #14141B;
       --on-surface: #FFFFFF;
-      --surface-variant: #1E1E28;
-      --on-surface-variant: #B0B6C3;
-      --outline: #343444;
+      --surface-variant: #1E1C2A;
+      --on-surface-variant: #B4B7C6;
+      --outline: #363348;
 
-      --hero-start: #050814;
-      --hero-mid: #161030;
-      --hero-end: #34084E;
-      --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(214, 0, 255, 0.05);
+      --hero-start: #080514;
+      --hero-mid: #1D0D38;
+      --hero-end: #4A0661;
+      --shadow-card: 0 4px 22px rgba(0, 0, 0, 0.48), 0 0 0 1px rgba(214, 0, 255, 0.07);
       --radius-card: 18px;
       --radius-pill: 999px;
+      --topbar-h: 60px;
+    }
+
+    :root[data-theme="light"] {
+      --primary: #007A8C;
+      --on-primary: #FFFFFF;
+      --primary-container: #D3F6FC;
+      --on-primary-container: #002C34;
+
+      --secondary: #8E00AD;
+      --on-secondary: #FFFFFF;
+      --secondary-container: #F5D7FF;
+      --on-secondary-container: #350044;
+
+      --tertiary: #5B3FD1;
+      --on-tertiary: #FFFFFF;
+      --tertiary-container: #E5DEFF;
+      --on-tertiary-container: #1D0B59;
+
+      --page-accent: #8E00AD;
+      --page-on-accent: #FFFFFF;
+      --page-accent-container: #F5D7FF;
+      --page-on-accent-container: #350044;
+      --page-accent-border: rgba(142, 0, 173, 0.34);
+
+      --bg: #F7F5FB;
+      --on-bg: #181622;
+      --surface: #FFFFFF;
+      --on-surface: #181622;
+      --surface-variant: #EFEAF7;
+      --on-surface-variant: #4D475E;
+      --outline: #CFC6DE;
+
+      --hero-start: #120628;
+      --hero-mid: #2C0E56;
+      --hero-end: #670782;
+      --shadow-card: 0 2px 10px rgba(142, 0, 173, 0.06), 0 8px 24px rgba(24, 16, 40, 0.05);
     }
 
     * {
@@ -54,30 +99,41 @@
       font-family: "Roboto", -apple-system, BlinkMacSystemFont, "Segoe UI", Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
       background-color: var(--bg);
       color: var(--on-bg);
-      line-height: 1.68;
+      line-height: 1.72;
       font-size: 16px;
       -webkit-font-smoothing: antialiased;
+      transition: background-color 0.2s ease, color 0.2s ease;
     }
 
-    /* Barra superior fixa inspirada na TopAppBar do CineBlend */
+    svg.icon {
+      width: 1em;
+      height: 1em;
+      display: inline-block;
+      vertical-align: middle;
+      flex-shrink: 0;
+    }
+
+    /* Barra superior fixa + seletor segmentado + barra de progresso */
     .topbar {
       position: sticky;
       top: 0;
-      z-index: 20;
-      background: rgba(14, 14, 21, 0.86);
+      z-index: 30;
+      background: color-mix(in srgb, var(--surface) 90%, transparent);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
-      border-bottom: 1px solid rgba(52, 52, 68, 0.75);
+      border-bottom: 1px solid color-mix(in srgb, var(--outline) 65%, transparent);
     }
 
     .topbar-inner {
-      max-width: 860px;
+      max-width: 1120px;
       margin: 0 auto;
-      padding: 10px 18px;
+      min-height: var(--topbar-h);
+      padding: 8px 20px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 12px;
+      flex-wrap: wrap;
     }
 
     .brand {
@@ -87,8 +143,9 @@
       text-decoration: none;
       color: var(--on-surface);
       font-weight: 700;
-      font-size: 1.05rem;
+      font-size: 1.02rem;
       letter-spacing: -0.01em;
+      min-width: 0;
     }
 
     .brand-logo-sm {
@@ -97,52 +154,120 @@
       border-radius: 10px;
       overflow: hidden;
       flex-shrink: 0;
-      box-shadow: 0 0 12px rgba(214, 0, 255, 0.28);
+      box-shadow: 0 0 12px color-mix(in srgb, var(--page-accent) 42%, transparent);
     }
 
     .brand-sub {
       display: block;
       font-size: 0.72rem;
-      font-weight: 500;
-      color: var(--on-surface-variant);
-      line-height: 1.1;
+      font-weight: 600;
+      color: var(--page-accent);
+      line-height: 1.15;
     }
 
-    .doc-switch-btn {
+    :root:not([data-theme="light"]) .brand-sub {
+      color: #EE82FF;
+    }
+
+    /* Seletor segmentado deixando explícito que estamos nos Termos de Uso */
+    .doc-switcher {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px;
+      border-radius: var(--radius-pill);
+      background: var(--surface-variant);
+      border: 1px solid color-mix(in srgb, var(--outline) 75%, transparent);
+      gap: 3px;
+    }
+
+    .doc-tab {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      background: linear-gradient(135deg, rgba(0, 243, 255, 0.2) 0%, rgba(0, 79, 88, 0.4) 100%);
-      color: #FFFFFF;
-      border: 1px solid rgba(0, 243, 255, 0.7);
+      padding: 6px 13px;
       border-radius: var(--radius-pill);
-      padding: 7px 14px;
-      font-size: 0.84rem;
+      font-size: 0.81rem;
       font-weight: 600;
       text-decoration: none;
-      box-shadow: 0 0 14px rgba(0, 243, 255, 0.22);
-      transition: background-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+      color: var(--on-surface-variant);
+      transition: background-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+      white-space: nowrap;
     }
 
-    .doc-switch-btn:hover {
-      background: linear-gradient(135deg, rgba(0, 243, 255, 0.34) 0%, rgba(0, 79, 88, 0.55) 100%);
-      box-shadow: 0 0 20px rgba(0, 243, 255, 0.42);
-      transform: translateY(-1px);
-      text-decoration: none;
-      color: #FFFFFF;
+    .doc-tab:hover:not(.active) {
+      color: var(--on-surface);
+      background: color-mix(in srgb, var(--outline) 28%, transparent);
     }
 
-    .doc-switch-btn:active {
+    .doc-tab.active {
+      background: var(--page-accent);
+      color: var(--page-on-accent);
+      font-weight: 700;
+      box-shadow: 0 2px 12px color-mix(in srgb, var(--page-accent) 42%, transparent);
+      cursor: default;
+    }
+
+    .doc-tab svg.icon {
+      width: 14px;
+      height: 14px;
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .action-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--surface-variant);
+      color: var(--on-surface);
+      border: 1px solid color-mix(in srgb, var(--outline) 70%, transparent);
+      border-radius: var(--radius-pill);
+      padding: 7px 12px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+    }
+
+    .action-btn:hover {
+      background: var(--page-accent-container);
+      color: var(--page-on-accent-container);
+      border-color: var(--page-accent-border);
+    }
+
+    .action-btn:active {
       transform: scale(0.97);
     }
 
-    /* Cabeçalho Hero com gradiente Cyberpunk OLED Neon e ícone oficial */
+    .action-btn svg.icon {
+      width: 15px;
+      height: 15px;
+    }
+
+    .reading-track {
+      height: 3px;
+      width: 100%;
+      background: color-mix(in srgb, var(--outline) 35%, transparent);
+    }
+
+    .reading-progress {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--page-accent), var(--tertiary));
+      transition: width 0.08s linear;
+    }
+
+    /* Cabeçalho Hero com identidade Magenta/Violeta dos Termos + marca d'água jurídica */
     .hero {
       position: relative;
-      background: linear-gradient(135deg, var(--hero-start) 0%, var(--hero-mid) 52%, var(--hero-end) 100%);
+      background: linear-gradient(135deg, var(--hero-start) 0%, var(--hero-mid) 56%, var(--hero-end) 100%);
       color: #FFFFFF;
-      padding: 40px 20px 42px;
-      text-align: center;
+      padding: 36px 20px 56px;
       overflow: hidden;
     }
 
@@ -151,122 +276,346 @@
       position: absolute;
       inset: 0;
       background:
-        radial-gradient(circle at 18% 22%, rgba(0, 243, 255, 0.18), transparent 45%),
-        radial-gradient(circle at 84% 78%, rgba(214, 0, 255, 0.24), transparent 48%);
+        radial-gradient(circle at 16% 24%, rgba(214, 0, 255, 0.24), transparent 46%),
+        radial-gradient(circle at 86% 76%, rgba(157, 122, 255, 0.2), transparent 46%);
       pointer-events: none;
     }
 
-    .hero-neon-edge {
+    .hero-watermark {
       position: absolute;
-      bottom: 0;
+      right: max(4%, 24px);
+      top: 50%;
+      transform: translateY(-52%);
+      width: 220px;
+      height: 220px;
+      opacity: 0.085;
+      color: #EE82FF;
+      pointer-events: none;
+    }
+
+    /* Borda inferior estilizada estilo ingresso serrilhado/ticket cinematográfico */
+    .hero-ticket-edge {
+      position: absolute;
+      bottom: -1px;
       left: 0;
       right: 0;
-      height: 2px;
-      background: linear-gradient(90deg, transparent 0%, var(--secondary) 30%, var(--primary) 70%, transparent 100%);
-      opacity: 0.78;
+      height: 13px;
+      background-image:
+        linear-gradient(135deg, transparent 50%, var(--bg) 50%),
+        linear-gradient(225deg, transparent 50%, var(--bg) 50%);
+      background-size: 20px 13px;
+      background-repeat: repeat-x;
     }
 
     .hero-inner {
       position: relative;
-      max-width: 780px;
+      max-width: 1080px;
       margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .hero-main {
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+      flex: 1 1 540px;
     }
 
     .app-icon-wrap {
-      width: 84px;
-      height: 84px;
-      margin: 0 auto 16px;
-      border-radius: 22px;
+      width: 74px;
+      height: 74px;
+      border-radius: 20px;
       background: #050814;
-      box-shadow:
-        0 10px 28px rgba(0, 0, 0, 0.65),
-        0 0 24px rgba(214, 0, 255, 0.24),
-        0 0 0 3px rgba(214, 0, 255, 0.3);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.55), 0 0 0 2px rgba(214, 0, 255, 0.5), 0 0 22px rgba(214, 0, 255, 0.28);
       overflow: hidden;
+      flex-shrink: 0;
       display: flex;
       align-items: center;
       justify-content: center;
     }
 
+    .page-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 4px 12px;
+      border-radius: var(--radius-pill);
+      background: rgba(214, 0, 255, 0.2);
+      border: 1px solid rgba(238, 130, 255, 0.5);
+      color: #FBD7FF;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .page-kicker svg.icon {
+      width: 14px;
+      height: 14px;
+    }
+
     .hero h1 {
-      margin: 0 0 10px;
-      font-size: clamp(1.7rem, 4vw, 2.35rem);
+      margin: 0 0 8px;
+      font-size: clamp(1.7rem, 3.6vw, 2.3rem);
       font-weight: 800;
       letter-spacing: -0.02em;
-      line-height: 1.18;
-      background: linear-gradient(90deg, #FFFFFF 0%, #FBD7FF 52%, #97F0FF 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
+      line-height: 1.15;
+      color: #FFFFFF;
     }
 
     .hero p {
-      margin: 0 auto;
-      max-width: 630px;
-      font-size: 1rem;
-      color: rgba(255, 255, 255, 0.88);
+      margin: 0;
+      max-width: 620px;
+      font-size: 0.98rem;
+      color: rgba(255, 255, 255, 0.9);
     }
 
     .trust-pills {
       display: flex;
       flex-wrap: wrap;
-      justify-content: center;
       gap: 8px;
-      margin-top: 20px;
+      margin-top: 16px;
     }
 
     .pill {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      padding: 6px 13px;
+      padding: 5px 12px;
       border-radius: var(--radius-pill);
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       font-weight: 600;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(214, 0, 255, 0.34);
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(214, 0, 255, 0.36);
       color: #FFFFFF;
     }
 
-    .meta-bar {
-      margin-top: 16px;
-      font-size: 0.86rem;
-      color: rgba(255, 255, 255, 0.78);
+    .pill svg.icon {
+      width: 14px;
+      height: 14px;
+      color: #FBD7FF;
     }
 
-    /* Container principal estilo ElevatedCard do Material 3 */
-    .container {
-      max-width: 860px;
-      margin: 24px auto 48px;
-      padding: 0 16px;
-      position: relative;
-      z-index: 2;
+    .hero-meta-box {
+      background: rgba(20, 6, 36, 0.58);
+      border: 1px solid rgba(214, 0, 255, 0.36);
+      border-radius: 16px;
+      padding: 15px 18px;
+      font-size: 0.85rem;
+      color: rgba(255, 255, 255, 0.92);
+      line-height: 1.7;
+      flex-shrink: 0;
+      min-width: 235px;
     }
 
-    .stack {
+    .hero-meta-box div strong {
+      color: #FBD7FF;
+    }
+
+    .hero-meta-doc {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 6px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid rgba(214, 0, 255, 0.25);
+      width: 100%;
+      font-weight: 700;
+      color: #FFFFFF;
+    }
+
+    /* Faixa horizontal fixa no mobile (< 900px) */
+    .mobile-toc {
+      display: none;
+      position: sticky;
+      top: calc(var(--topbar-h) + 3px);
+      z-index: 25;
+      background: color-mix(in srgb, var(--surface) 94%, transparent);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid color-mix(in srgb, var(--outline) 60%, transparent);
+    }
+
+    .mobile-toc-scroll {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 10px 16px;
+      scrollbar-width: none;
+    }
+
+    .mobile-toc-scroll::-webkit-scrollbar {
+      display: none;
+    }
+
+    .mobile-toc a {
+      white-space: nowrap;
+      padding: 6px 12px;
+      border-radius: var(--radius-pill);
+      background: var(--surface-variant);
+      color: var(--on-surface);
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      border: 1px solid transparent;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .mobile-toc a.active {
+      background: var(--page-accent-container);
+      color: var(--page-on-accent-container);
+      border-color: var(--page-accent-border);
+    }
+
+    /* Layout Editorial em 2 Colunas (Sidebar Sticky + Conteúdo) */
+    .page-layout {
+      max-width: 1120px;
+      margin: 28px auto 56px;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: 265px minmax(0, 1fr);
+      gap: 40px;
+      align-items: start;
+    }
+
+    .sidebar {
+      position: sticky;
+      top: calc(var(--topbar-h) + 24px);
       display: flex;
       flex-direction: column;
       gap: 16px;
     }
 
-    .m3-card {
+    .sidebar-panel {
       background: var(--surface);
-      border: 1px solid rgba(52, 52, 68, 0.85);
+      border: 1px solid color-mix(in srgb, var(--outline) 65%, transparent);
       border-radius: var(--radius-card);
       box-shadow: var(--shadow-card);
-      padding: clamp(20px, 3.5vw, 32px);
+      padding: 16px 12px;
     }
 
-    /* Cartão de resumo direto em destaque Roxo Container sólido */
+    .sidebar-eyebrow {
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--page-accent);
+      margin: 0 0 10px 10px;
+    }
+
+    :root:not([data-theme="light"]) .sidebar-eyebrow {
+      color: #EE82FF;
+    }
+
+    .sidebar-nav {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .sidebar-nav a {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 10px;
+      border-radius: 10px;
+      border-left: 3px solid transparent;
+      color: var(--on-surface-variant);
+      text-decoration: none;
+      font-size: 0.86rem;
+      font-weight: 500;
+      line-height: 1.3;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .sidebar-nav a:hover {
+      background: var(--surface-variant);
+      color: var(--on-surface);
+    }
+
+    .sidebar-nav a.active {
+      background: var(--page-accent-container);
+      color: var(--page-on-accent-container);
+      border-left-color: var(--page-accent);
+      font-weight: 700;
+    }
+
+    .sidebar-actions-links {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid color-mix(in srgb, var(--outline) 55%, transparent);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .sidebar-actions-links a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      padding: 7px 10px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--on-surface-variant);
+      text-decoration: none;
+      border-radius: 8px;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .sidebar-actions-links a:hover {
+      background: var(--surface-variant);
+      color: var(--on-surface);
+    }
+
+    .sidebar-actions-links a.sibling-doc {
+      color: var(--primary);
+    }
+
+    .sidebar-trust {
+      background: var(--page-accent-container);
+      color: var(--page-on-accent-container);
+      border: 1px solid var(--page-accent-border);
+      border-radius: 16px;
+      padding: 14px 16px;
+      font-size: 0.84rem;
+      line-height: 1.5;
+    }
+
+    .sidebar-trust-title {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 700;
+      margin-bottom: 4px;
+      color: var(--on-surface);
+    }
+
+    :root:not([data-theme="light"]) .sidebar-trust-title {
+      color: #FFFFFF;
+    }
+
+    /* Coluna de Leitura Editorial */
+    .editorial-content {
+      min-width: 0;
+      max-width: 760px;
+    }
+
     .summary-card {
-      background: linear-gradient(135deg, #270F38 0%, #141724 100%);
-      color: var(--on-secondary-container);
-      border: 1px solid rgba(214, 0, 255, 0.36);
+      background: var(--page-accent-container);
+      color: var(--page-on-accent-container);
+      border: 1px solid var(--page-accent-border);
       border-radius: var(--radius-card);
       padding: 20px 22px;
       display: flex;
       gap: 14px;
       align-items: flex-start;
+      margin-bottom: 32px;
       box-shadow: var(--shadow-card);
     }
 
@@ -274,98 +623,57 @@
       width: 42px;
       height: 42px;
       border-radius: 12px;
-      background: #170824;
-      border: 1px solid rgba(214, 0, 255, 0.55);
-      color: var(--secondary);
+      background: var(--page-accent);
+      color: var(--page-on-accent);
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 1.25rem;
       flex-shrink: 0;
-      box-shadow: 0 0 14px rgba(214, 0, 255, 0.24);
     }
 
-    .summary-title {
+    .summary-icon svg.icon {
+      width: 22px;
+      height: 22px;
+    }
+
+    .summary-card strong.summary-title {
       display: block;
       font-size: 1.04rem;
-      font-weight: 700;
-      margin-bottom: 6px;
+      margin-bottom: 4px;
+      color: var(--on-surface);
+    }
+
+    :root:not([data-theme="light"]) .summary-card strong.summary-title {
       color: #FFFFFF;
     }
 
     .summary-card p {
       margin: 0;
       font-size: 0.95rem;
-      color: var(--on-secondary-container);
-    }
-
-    .summary-card p strong {
-      display: inline;
-      font-size: inherit;
-      margin: 0;
-      color: #FFFFFF;
+      color: var(--page-on-accent-container);
     }
 
     .summary-card a {
-      color: var(--primary);
+      color: inherit;
+      font-weight: 700;
       text-decoration: underline;
     }
 
-    /* Índice estilo chips navegáveis */
-    .section-eyebrow {
-      font-size: 0.76rem;
-      font-weight: 700;
-      letter-spacing: 0.09em;
-      text-transform: uppercase;
-      color: var(--primary);
-      margin: 0 0 10px 4px;
-    }
-
-    nav.toc-grid {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    nav.toc-grid a {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 7px 13px;
-      border-radius: var(--radius-pill);
-      background: var(--surface-variant);
-      color: var(--on-surface);
-      text-decoration: none;
-      font-size: 0.87rem;
-      font-weight: 500;
-      border: 1px solid rgba(52, 52, 68, 0.8);
-      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
-    }
-
-    nav.toc-grid a:hover {
-      background: var(--secondary-container);
-      color: var(--on-secondary-container);
-      border-color: rgba(214, 0, 255, 0.55);
-      transform: translateY(-1px);
-      text-decoration: none;
-    }
-
-    /* Seções dos termos com ícones tonais Material 3 */
     .policy-section {
-      scroll-margin-top: 76px;
+      scroll-margin-top: calc(var(--topbar-h) + 28px);
+      padding-bottom: 28px;
     }
 
     .policy-section + .policy-section {
-      margin-top: 28px;
-      padding-top: 26px;
-      border-top: 1px solid rgba(52, 52, 68, 0.7);
+      padding-top: 28px;
+      border-top: 1px solid color-mix(in srgb, var(--outline) 55%, transparent);
     }
 
     .sec-head {
       display: flex;
       align-items: center;
       gap: 12px;
-      margin-bottom: 12px;
+      margin-bottom: 14px;
     }
 
     .sec-badge {
@@ -375,43 +683,52 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 1.1rem;
       flex-shrink: 0;
-      background: var(--primary-container);
-      color: var(--on-primary-container);
-      border: 1px solid rgba(0, 243, 255, 0.25);
-    }
-
-    .sec-badge.magenta {
       background: var(--secondary-container);
       color: var(--on-secondary-container);
-      border-color: rgba(214, 0, 255, 0.3);
+      border: 1px solid color-mix(in srgb, var(--secondary) 32%, transparent);
+    }
+
+    .sec-badge svg.icon {
+      width: 20px;
+      height: 20px;
+    }
+
+    .sec-badge.cyan {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+      border-color: color-mix(in srgb, var(--primary) 28%, transparent);
     }
 
     .sec-badge.violet {
       background: var(--tertiary-container);
       color: var(--on-tertiary-container);
-      border-color: rgba(157, 122, 255, 0.3);
+      border-color: color-mix(in srgb, var(--tertiary) 32%, transparent);
     }
 
     h2 {
       margin: 0;
-      font-size: 1.2rem;
+      font-size: 1.24rem;
       font-weight: 700;
       color: var(--on-surface);
       line-height: 1.3;
+      letter-spacing: -0.01em;
     }
 
     h3 {
       font-size: 1rem;
       font-weight: 700;
       margin: 18px 0 6px;
-      color: var(--primary);
+      color: var(--secondary);
+    }
+
+    :root:not([data-theme="light"]) h3 {
+      color: #EE82FF;
     }
 
     p {
-      margin: 0 0 11px;
-      color: #D8DCE6;
+      margin: 0 0 12px;
+      color: var(--on-bg);
     }
 
     p:last-child {
@@ -419,113 +736,167 @@
     }
 
     ul {
-      margin: 6px 0 12px;
+      margin: 6px 0 14px;
       padding-left: 20px;
     }
 
     li {
-      margin-bottom: 7px;
-      color: #D8DCE6;
-    }
-
-    li strong,
-    p strong {
-      color: #FFFFFF;
+      margin-bottom: 8px;
+      color: var(--on-bg);
     }
 
     .muted {
       color: var(--on-surface-variant);
-      font-size: 0.93rem;
+      font-size: 0.94rem;
     }
 
-    /* Blocos de informação em grade */
     .info-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
       gap: 12px;
-      margin: 12px 0 14px;
+      margin: 14px 0;
     }
 
     .info-tile {
-      background: var(--surface-variant);
+      background: var(--surface);
       border-radius: 14px;
-      padding: 14px 16px;
-      border: 1px solid rgba(52, 52, 68, 0.85);
+      padding: 15px 16px;
+      border: 1px solid color-mix(in srgb, var(--outline) 65%, transparent);
+      box-shadow: var(--shadow-card);
     }
 
     .info-tile .label {
       display: block;
-      font-size: 0.78rem;
+      font-size: 0.76rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
+      letter-spacing: 0.06em;
       color: var(--primary);
-      margin-bottom: 5px;
+      margin-bottom: 6px;
     }
 
     .info-tile.magenta .label {
+      color: var(--secondary);
+    }
+
+    :root:not([data-theme="light"]) .info-tile.magenta .label {
       color: #EE82FF;
     }
 
     .info-tile.violet .label {
+      color: var(--tertiary);
+    }
+
+    :root:not([data-theme="light"]) .info-tile.violet .label {
       color: #C2AAFF;
     }
 
     .info-tile .value {
-      font-size: 0.93rem;
-      color: #DCE0EA;
+      font-size: 0.92rem;
+      color: var(--on-surface);
       line-height: 1.5;
     }
 
-    /* Lista destacada para conduta e regras */
     .rule-list {
       list-style: none;
       padding: 0;
-      margin: 12px 0 0;
+      margin: 14px 0 0;
       display: grid;
       gap: 10px;
     }
 
     .rule-list li {
       margin: 0;
-      padding: 12px 14px;
-      border-radius: 12px;
-      background: var(--surface-variant);
-      border-left: 3px solid var(--primary);
+      padding: 13px 16px;
+      border-radius: 14px;
+      background: var(--surface);
+      border: 1px solid color-mix(in srgb, var(--outline) 60%, transparent);
+      border-left: 4px solid var(--secondary);
       font-size: 0.95rem;
+      box-shadow: var(--shadow-card);
     }
 
-    .rule-list li.accent-magenta {
-      border-left-color: var(--secondary);
+    .rule-list li.accent-cyan {
+      border-left-color: var(--primary);
     }
 
     .rule-list li.accent-violet {
       border-left-color: var(--tertiary);
     }
 
-    /* Caixa de destaque / aviso legal */
+    /* Resumo técnico colapsável */
+    .tech-details {
+      margin-top: 14px;
+      background: var(--surface);
+      border: 1px solid color-mix(in srgb, var(--outline) 65%, transparent);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    .tech-details summary {
+      list-style: none;
+      padding: 12px 16px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--secondary);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      user-select: none;
+    }
+
+    :root:not([data-theme="light"]) .tech-details summary {
+      color: #EE82FF;
+    }
+
+    .tech-details summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .tech-details summary:hover {
+      background: color-mix(in srgb, var(--secondary-container) 35%, transparent);
+    }
+
+    .tech-details .chevron {
+      transition: transform 0.2s ease;
+    }
+
+    .tech-details[open] .chevron {
+      transform: rotate(180deg);
+    }
+
+    .tech-details-body {
+      padding: 12px 16px 14px;
+      border-top: 1px solid color-mix(in srgb, var(--outline) 50%, transparent);
+      font-size: 0.88rem;
+      color: var(--on-surface-variant);
+      display: grid;
+      gap: 6px;
+    }
+
     .callout-box {
       margin-top: 14px;
       padding: 15px 18px;
       border-radius: 14px;
-      background: linear-gradient(135deg, rgba(0, 243, 255, 0.08), rgba(214, 0, 255, 0.1));
-      border: 1px solid rgba(214, 0, 255, 0.32);
-      color: #F2F4F8;
+      background: color-mix(in srgb, var(--page-accent-container) 72%, var(--surface));
+      border: 1px solid var(--page-accent-border);
+      color: var(--on-surface);
       font-size: 0.95rem;
     }
 
-    /* Cartão de contato */
     .contact-card {
-      background: linear-gradient(135deg, rgba(92, 0, 122, 0.4) 0%, rgba(0, 79, 88, 0.42) 100%);
-      color: #F2F4F8;
-      border-radius: 16px;
-      padding: 20px 22px;
+      background: var(--secondary-container);
+      color: var(--on-secondary-container);
+      border-radius: 18px;
+      padding: 22px 24px;
       margin-top: 14px;
-      border: 1px solid rgba(214, 0, 255, 0.32);
+      border: 1px solid var(--page-accent-border);
     }
 
     .contact-card p {
-      color: #E6ECF5;
+      color: var(--on-secondary-container);
       margin-bottom: 7px;
     }
 
@@ -538,8 +909,11 @@
       text-underline-offset: 3px;
     }
 
-    a:hover {
-      color: #EE82FF;
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
     }
 
     .btn-email,
@@ -547,58 +921,90 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
-      color: #050814;
-      padding: 12px 20px;
+      background-color: var(--page-accent);
+      color: var(--page-on-accent);
+      padding: 11px 18px;
       border-radius: 12px;
-      font-weight: 800;
-      font-size: 0.95rem;
-      margin-top: 10px;
+      font-weight: 700;
+      font-size: 0.93rem;
       text-decoration: none;
-      box-shadow: 0 4px 16px rgba(0, 243, 255, 0.25);
-      transition: transform 0.15s ease, filter 0.15s ease, box-shadow 0.15s ease;
+      box-shadow: 0 3px 14px color-mix(in srgb, var(--page-accent) 35%, transparent);
+      transition: transform 0.15s ease, filter 0.15s ease;
     }
 
     .btn-email:hover,
     .contact-card a.btn-email:hover {
-      filter: brightness(1.06);
+      filter: brightness(1.08);
       transform: translateY(-1px);
       text-decoration: none;
-      color: #000000;
-      box-shadow: 0 6px 22px rgba(214, 0, 255, 0.38);
     }
 
-    .btn-email:active,
-    .contact-card a.btn-email:active {
-      transform: translateY(0);
+    .btn-copy-inline {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--surface);
+      color: var(--on-surface);
+      border: 1px solid var(--page-accent-border);
+      padding: 11px 16px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: background-color 0.15s ease, transform 0.1s ease;
+    }
+
+    .btn-copy-inline:hover {
+      background: var(--surface-variant);
+    }
+
+    .btn-copy-inline:active {
+      transform: scale(0.97);
     }
 
     .contact-hint {
-      margin-top: 10px;
+      margin-top: 12px;
       font-size: 0.86rem;
-      color: var(--on-surface-variant);
+      opacity: 0.9;
       line-height: 1.5;
     }
 
     code {
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.86em;
-      background: rgba(0, 79, 88, 0.45);
-      color: var(--on-primary-container);
+      font-size: 0.85em;
+      background: color-mix(in srgb, var(--secondary-container) 55%, var(--surface-variant));
+      color: var(--on-surface);
       padding: 2px 6px;
       border-radius: 6px;
-      border: 1px solid rgba(0, 243, 255, 0.18);
     }
 
     footer {
+      border-top: 1px solid color-mix(in srgb, var(--outline) 50%, transparent);
       text-align: center;
       color: var(--on-surface-variant);
       font-size: 0.86rem;
-      padding: 8px 16px 44px;
+      padding: 24px 16px 42px;
     }
 
     footer .footer-nav {
       margin-bottom: 10px;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    footer .footer-current {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 10px;
+      border-radius: var(--radius-pill);
+      background: var(--page-accent-container);
+      color: var(--page-on-accent-container);
+      font-weight: 700;
+      font-size: 0.82rem;
     }
 
     footer .footer-nav a {
@@ -616,24 +1022,27 @@
       position: fixed;
       right: 20px;
       bottom: 22px;
-      z-index: 30;
+      z-index: 35;
       width: 48px;
       height: 48px;
       border-radius: 16px;
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
-      color: #050814;
-      font-size: 1.3rem;
-      font-weight: 800;
+      border: none;
+      background-color: var(--page-accent);
+      color: var(--page-on-accent);
       display: flex;
       align-items: center;
       justify-content: center;
       cursor: pointer;
-      box-shadow: 0 6px 20px rgba(0, 243, 255, 0.28), 0 4px 16px rgba(214, 0, 255, 0.28);
+      box-shadow: 0 6px 20px color-mix(in srgb, var(--page-accent) 40%, rgba(0, 0, 0, 0.35));
       opacity: 0;
       visibility: hidden;
       transform: translateY(14px);
       transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease, filter 0.15s ease;
+    }
+
+    .back-to-top svg.icon {
+      width: 22px;
+      height: 22px;
     }
 
     .back-to-top.visible {
@@ -651,22 +1060,101 @@
       transform: scale(0.95);
     }
 
-    @media (max-width: 560px) {
+    /* Notificação discreta ao copiar e-mail */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      z-index: 40;
+      transform: translate(-50%, 16px);
+      background: var(--on-bg);
+      color: var(--bg);
+      padding: 10px 18px;
+      border-radius: var(--radius-pill);
+      font-size: 0.86rem;
+      font-weight: 600;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+    }
+
+    .toast.visible {
+      opacity: 1;
+      visibility: visible;
+      transform: translate(-50%, 0);
+    }
+
+    /* Responsividade */
+    @media (max-width: 900px) {
+      .sidebar {
+        display: none;
+      }
+      .mobile-toc {
+        display: block;
+      }
+      .page-layout {
+        grid-template-columns: 1fr;
+        gap: 0;
+        margin-top: 22px;
+      }
+      .editorial-content {
+        max-width: 100%;
+      }
+      .policy-section {
+        scroll-margin-top: calc(var(--topbar-h) + 64px);
+      }
+      .hero-watermark {
+        width: 150px;
+        height: 150px;
+        opacity: 0.06;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .topbar-inner {
+        padding: 8px 14px;
+      }
+      .doc-switcher {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+      }
+      .doc-tab {
+        flex: 1;
+        justify-content: center;
+      }
+      .action-label-desktop {
+        display: none;
+      }
+      .hero {
+        padding: 28px 16px 46px;
+      }
+      .hero-main {
+        flex-direction: column;
+        gap: 14px;
+      }
+      .hero-meta-box {
+        width: 100%;
+      }
       .summary-card {
         flex-direction: column;
       }
-      .topbar-inner {
-        padding: 10px 14px;
-      }
-      .doc-switch-btn {
-        padding: 6px 11px;
-        font-size: 0.78rem;
+      .page-layout {
+        padding: 0 16px;
       }
     }
 
     @media print {
-      .topbar, .hero-neon-edge, .toc-card, .back-to-top {
-        display: none;
+      .topbar,
+      .mobile-toc,
+      .sidebar,
+      .hero-ticket-edge,
+      .hero-watermark,
+      .back-to-top,
+      .toast,
+      .btn-copy-inline {
+        display: none !important;
       }
       body {
         background: #FFFFFF;
@@ -675,30 +1163,48 @@
       .hero {
         background: none;
         color: #000000;
-        padding: 12px 0;
+        padding: 8px 0 18px;
+        border-bottom: 2px solid #CCCCCC;
       }
-      .hero h1 {
-        -webkit-text-fill-color: #000000;
-        color: #000000;
-      }
-      .hero p, .meta-bar, .pill, p, li {
+      .hero p,
+      .pill,
+      .page-kicker,
+      .hero-meta-box,
+      .hero-meta-doc,
+      .hero-meta-box div strong {
         color: #222222;
+        background: none;
         border-color: #CCCCCC;
       }
-      .container {
-        margin-top: 0;
+      .page-layout {
+        display: block;
+        margin: 18px 0;
+        padding: 0;
       }
-      .m3-card, .summary-card, .contact-card, .info-tile, .rule-list li {
+      .editorial-content {
+        max-width: 100%;
+      }
+      .rule-list li,
+      .info-tile,
+      .summary-card,
+      .contact-card,
+      .callout-box {
+        box-shadow: none;
         background: #FFFFFF;
         color: #111111;
-        box-shadow: none;
-        border: 1px solid #DDDDDD;
+        border: 1px solid #CCCCCC;
+      }
+      p, li, h2, h3 {
+        color: #111111;
+      }
+      .tech-details {
+        display: block;
       }
     }
   </style>
 </head>
 <body>
-  <div class="topbar">
+  <header class="topbar">
     <div class="topbar-inner">
       <a class="brand" href="#topo">
         <span class="brand-logo-sm" aria-hidden="true">
@@ -725,79 +1231,177 @@
           <span class="brand-sub">Termos de Uso</span>
         </span>
       </a>
-      <a class="doc-switch-btn" href="https://rafaelblack92-design.github.io/privacidade_CineBlend/" title="Acessar Política de Privacidade">
-        &larr; 🛡️ Política de Privacidade
-      </a>
-    </div>
-  </div>
 
-  <header class="hero" id="topo">
-    <div class="hero-inner">
-      <div class="app-icon-wrap" aria-hidden="true">
-        <svg viewBox="0 0 108 108" width="84" height="84" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <linearGradient id="cbGradHero" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stop-color="#00F3FF" />
-              <stop offset="52%" stop-color="#7B61FF" />
-              <stop offset="100%" stop-color="#D600FF" />
-            </linearGradient>
-            <radialGradient id="cbGlow" cx="50%" cy="50%" r="50%">
-              <stop offset="0%" stop-color="#00F3FF" stop-opacity="0.18" />
-              <stop offset="60%" stop-color="#D600FF" stop-opacity="0.14" />
-              <stop offset="100%" stop-color="#050814" stop-opacity="0" />
-            </radialGradient>
-          </defs>
-          <rect width="108" height="108" fill="#050814" />
-          <circle cx="54" cy="54" r="46" fill="url(#cbGlow)" />
-          <circle cx="54" cy="54" r="43" fill="none" stroke="url(#cbGradHero)" stroke-width="2.8" />
-          <path d="M40 24 L41.5 27 L44.5 28.5 L41.5 30 L40 33 L38.5 30 L35.5 28.5 L38.5 27 Z" fill="#00F3FF" />
-          <path d="M73 30 L74 32.2 L76.2 33.2 L74 34.2 L73 36.4 L72 34.2 L69.8 33.2 L72 32.2 Z" fill="#D600FF" />
-          <path d="M46 37 C49 25 58 21 67 17 L73 23 C65 27 59 31 56 37" fill="none" stroke="url(#cbGradHero)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
-          <line x1="53" y1="26" x2="58" y2="30" stroke="#97F0FF" stroke-width="1.6" stroke-linecap="round" />
-          <line x1="60" y1="22" x2="65" y2="26" stroke="#EE82FF" stroke-width="1.6" stroke-linecap="round" />
-          <path d="M33 38 H71 L64 67 H40 Z" fill="rgba(0, 243, 255, 0.05)" stroke="url(#cbGradHero)" stroke-width="2.8" stroke-linejoin="round" />
-          <line x1="31" y1="38" x2="73" y2="38" stroke="url(#cbGradHero)" stroke-width="3" stroke-linecap="round" />
-          <path d="M70 43 H77 C81 43 81 60 75 60 H66" fill="none" stroke="#D600FF" stroke-width="2.8" stroke-linecap="round" />
-          <polygon points="48,46 48,59 60,52.5" fill="rgba(214, 0, 255, 0.14)" stroke="url(#cbGradHero)" stroke-width="2.5" stroke-linejoin="round" />
-          <path d="M42 67 H62 L69 84 H35 Z" fill="rgba(214, 0, 255, 0.06)" stroke="url(#cbGradHero)" stroke-width="2.8" stroke-linejoin="round" />
-          <circle cx="52" cy="76.5" r="4" fill="none" stroke="url(#cbGradHero)" stroke-width="2.2" />
-          <line x1="52" y1="76.5" x2="52" y2="73.2" stroke="#00F3FF" stroke-width="2" stroke-linecap="round" />
-        </svg>
-      </div>
-      <h1>Termos de Uso</h1>
-      <p>
-        Regras claras e condições de serviço que regem o acesso e a utilização do aplicativo
-        <strong>CineBlend</strong> para Android.
-      </p>
-      <div class="trust-pills">
-        <span class="pill">🎬 Guia Oficial de Catálogos</span>
-        <span class="pill">🎟️ Ciclo Diário 06:00 BRT</span>
-        <span class="pill">💳 Google Play Billing</span>
-        <span class="pill">⚖️ CDC &amp; Legislação Brasileira</span>
-      </div>
-      <div class="meta-bar">
-        Desenvolvedor: <strong>Rafael Sales Lins</strong> &bull; Versão: <strong>1.0</strong> &bull; Atualizado em <strong>Novembro de 2026</strong>
+      <!-- Seletor segmentado deixando explícita a página ativa -->
+      <nav class="doc-switcher" aria-label="Documentos legais do CineBlend">
+        <a class="doc-tab" href="https://rafaelblack92-design.github.io/privacidade_CineBlend/" title="Acessar Política de Privacidade">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>
+          </svg>
+          Privacidade
+        </a>
+        <span class="doc-tab active" aria-current="page">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+          Termos de Uso
+        </span>
+      </nav>
+
+      <div class="topbar-actions">
+        <button type="button" class="action-btn" id="copyEmailTop" aria-label="Copiar e-mail de suporte" title="Copiar e-mail de suporte">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="9" y="9" width="13" height="13" rx="2"/>
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+          </svg>
+          <span class="action-label-desktop">Copiar e-mail</span>
+        </button>
+
+        <button type="button" class="action-btn" id="printPageBtn" aria-label="Imprimir ou salvar em PDF" title="Imprimir ou salvar em PDF">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 6 2 18 2 18 9"/>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+            <rect x="6" y="14" width="12" height="8"/>
+          </svg>
+          <span class="action-label-desktop">PDF</span>
+        </button>
+
+        <button type="button" class="action-btn" id="themeToggle" aria-label="Alternar tema claro ou escuro">
+          <span id="themeIcon" aria-hidden="true"></span>
+          <span id="themeLabel">Tema</span>
+        </button>
       </div>
     </div>
-    <div class="hero-neon-edge" aria-hidden="true"></div>
+    <div class="reading-track" aria-hidden="true">
+      <div class="reading-progress" id="readingProgress"></div>
+    </div>
   </header>
 
-  <main class="container">
-    <div class="stack">
-      <div class="summary-card">
-        <div class="summary-icon" aria-hidden="true">📜</div>
+  <section class="hero" id="topo">
+    <!-- Marca d'água exclusiva dos Termos de Uso (Balança Legal) -->
+    <svg class="hero-watermark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/>
+      <path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/>
+      <path d="M7 21h10"/>
+      <path d="M12 3v18"/>
+      <path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/>
+    </svg>
+
+    <div class="hero-inner">
+      <div class="hero-main">
+        <div class="app-icon-wrap" aria-hidden="true">
+          <svg viewBox="0 0 108 108" width="74" height="74" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="cbGradHero" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#00F3FF" />
+                <stop offset="52%" stop-color="#7B61FF" />
+                <stop offset="100%" stop-color="#D600FF" />
+              </linearGradient>
+              <radialGradient id="cbGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#00F3FF" stop-opacity="0.16" />
+                <stop offset="60%" stop-color="#D600FF" stop-opacity="0.2" />
+                <stop offset="100%" stop-color="#050814" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+            <rect width="108" height="108" fill="#050814" />
+            <circle cx="54" cy="54" r="46" fill="url(#cbGlow)" />
+            <circle cx="54" cy="54" r="43" fill="none" stroke="url(#cbGradHero)" stroke-width="2.8" />
+            <path d="M40 24 L41.5 27 L44.5 28.5 L41.5 30 L40 33 L38.5 30 L35.5 28.5 L38.5 27 Z" fill="#00F3FF" />
+            <path d="M73 30 L74 32.2 L76.2 33.2 L74 34.2 L73 36.4 L72 34.2 L69.8 33.2 L72 32.2 Z" fill="#D600FF" />
+            <path d="M46 37 C49 25 58 21 67 17 L73 23 C65 27 59 31 56 37" fill="none" stroke="url(#cbGradHero)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+            <line x1="53" y1="26" x2="58" y2="30" stroke="#97F0FF" stroke-width="1.6" stroke-linecap="round" />
+            <line x1="60" y1="22" x2="65" y2="26" stroke="#EE82FF" stroke-width="1.6" stroke-linecap="round" />
+            <path d="M33 38 H71 L64 67 H40 Z" fill="rgba(0, 243, 255, 0.05)" stroke="url(#cbGradHero)" stroke-width="2.8" stroke-linejoin="round" />
+            <line x1="31" y1="38" x2="73" y2="38" stroke="url(#cbGradHero)" stroke-width="3" stroke-linecap="round" />
+            <path d="M70 43 H77 C81 43 81 60 75 60 H66" fill="none" stroke="#D600FF" stroke-width="2.8" stroke-linecap="round" />
+            <polygon points="48,46 48,59 60,52.5" fill="rgba(214, 0, 255, 0.14)" stroke="url(#cbGradHero)" stroke-width="2.5" stroke-linejoin="round" />
+            <path d="M42 67 H62 L69 84 H35 Z" fill="rgba(214, 0, 255, 0.06)" stroke="url(#cbGradHero)" stroke-width="2.8" stroke-linejoin="round" />
+            <circle cx="52" cy="76.5" r="4" fill="none" stroke="url(#cbGradHero)" stroke-width="2.2" />
+            <line x1="52" y1="76.5" x2="52" y2="73.2" stroke="#00F3FF" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </div>
         <div>
-          <strong class="summary-title">Resumo em linguagem acessível</strong>
+          <span class="page-kicker">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/>
+            </svg>
+            Documento 2 de 2 &bull; Regras e Condições de Serviço
+          </span>
+          <h1>Termos de Uso</h1>
           <p>
-            O <strong>CineBlend</strong> é um utilitário de curadoria cinematográfica que combina obras com o auxílio de Inteligência Artificial para sugerir onde assistir legalmente no Brasil. Os ingressos (<em>tickets</em>) são itens virtuais recreativos sem valor monetário. O CineBlend <strong>não transmite, não reproduz e não hospeda</strong> filmes ou séries. Ao utilizar o app, você concorda com estes termos e com nossa <a href="https://rafaelblack92-design.github.io/privacidade_CineBlend/">Política de Privacidade</a>.
+            Regras claras e condições de serviço que regem o acesso e a utilização do aplicativo
+            <strong>CineBlend</strong> para Android.
           </p>
+          <div class="trust-pills">
+            <span class="pill">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/>
+              </svg>
+              Guia Oficial de Catálogos
+            </span>
+            <span class="pill">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2M13 17v2M13 11v2"/>
+              </svg>
+              Ciclo Diário 06:00 BRT
+            </span>
+            <span class="pill">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/>
+              </svg>
+              Google Play Billing
+            </span>
+            <span class="pill">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/>
+              </svg>
+              CDC &amp; Legislação Brasileira
+            </span>
+          </div>
         </div>
       </div>
 
-      <section class="m3-card toc-card" aria-label="Navegação rápida">
-        <p class="section-eyebrow">Navegação rápida</p>
-        <nav class="toc-grid">
-          <a href="#elegibilidade">1. Elegibilidade</a>
+      <div class="hero-meta-box">
+        <div class="hero-meta-doc">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="#EE82FF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/>
+          </svg>
+          Termos de Uso
+        </div>
+        <div><strong>Desenvolvedor:</strong> Rafael Sales Lins</div>
+        <div><strong>Versão:</strong> 1.0</div>
+        <div><strong>Atualizado em:</strong> Novembro de 2026</div>
+      </div>
+    </div>
+    <div class="hero-ticket-edge" aria-hidden="true"></div>
+  </section>
+
+  <!-- Navegação rápida fixa para telas menores -->
+  <nav class="mobile-toc" aria-label="Navegação rápida entre seções">
+    <div class="mobile-toc-scroll" id="mobileToc">
+      <a href="#elegibilidade" class="active">1. Elegibilidade</a>
+      <a href="#servicos">2. Serviços</a>
+      <a href="#ia-gemini">3. IA (Gemini)</a>
+      <a href="#ingressos">4. Ingressos (06h)</a>
+      <a href="#assinaturas">5. Planos e pagamentos</a>
+      <a href="#conduta">6. Conduta e anti-fraude</a>
+      <a href="#propriedade">7. Propriedade intelectual</a>
+      <a href="#terceiros">8. Links externos</a>
+      <a href="#responsabilidade">9. Responsabilidade</a>
+      <a href="#exclusao">10. Exclusão e rescisão</a>
+      <a href="#alteracoes">11. Alterações</a>
+      <a href="#legislacao">12. Legislação e foro</a>
+      <a href="#contato">13. Contato</a>
+    </div>
+  </nav>
+
+  <main class="page-layout">
+    <!-- Sidebar fixa no desktop -->
+    <aside class="sidebar" aria-label="Índice lateral dos termos de uso">
+      <div class="sidebar-panel">
+        <p class="sidebar-eyebrow">Nesta página &bull; Termos</p>
+        <nav class="sidebar-nav" id="sidebarNav">
+          <a href="#elegibilidade" class="active">1. Elegibilidade</a>
           <a href="#servicos">2. Serviços</a>
           <a href="#ia-gemini">3. IA (Gemini)</a>
           <a href="#ingressos">4. Ingressos (06h)</a>
@@ -811,282 +1415,521 @@
           <a href="#legislacao">12. Legislação e foro</a>
           <a href="#contato">13. Contato</a>
         </nav>
+
+        <div class="sidebar-actions-links">
+          <a href="#topo">
+            <span>Voltar ao topo</span>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m18 15-6-6-6 6"/>
+            </svg>
+          </a>
+          <a class="sibling-doc" href="https://rafaelblack92-design.github.io/privacidade_CineBlend/">
+            <span>Ver Política de Privacidade</span>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M19 12H5"/><path d="m12 19-7-7 7-7"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="sidebar-trust">
+        <div class="sidebar-trust-title">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/>
+          </svg>
+          Regras em Resumo
+        </div>
+        Guia oficial (não reproduz vídeos), ciclo diário de ingressos às 06:00 BRT e cobrança via Google Play.
+      </div>
+    </aside>
+
+    <!-- Conteúdo editorial -->
+    <article class="editorial-content">
+      <div class="summary-card">
+        <div class="summary-icon" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+        </div>
+        <div>
+          <strong class="summary-title">Resumo em linguagem acessível</strong>
+          <p>
+            O <strong>CineBlend</strong> é um utilitário de curadoria cinematográfica que combina obras com o auxílio de Inteligência Artificial para sugerir onde assistir legalmente no Brasil. Os ingressos (<em>tickets</em>) são itens virtuais recreativos sem valor monetário. O CineBlend <strong>não transmite, não reproduz e não hospeda</strong> filmes ou séries. Ao utilizar o app, você concorda com estes termos e com nossa <a href="https://rafaelblack92-design.github.io/privacidade_CineBlend/">Política de Privacidade</a>.
+          </p>
+        </div>
+      </div>
+
+      <section id="elegibilidade" class="policy-section">
+        <div class="sec-head">
+          <div class="sec-badge cyan" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+            </svg>
+          </div>
+          <h2>1. Elegibilidade e capacidade civil</h2>
+        </div>
+        <p>
+          O aplicativo <strong>CineBlend</strong> é destinado ao público geral a partir de <strong>13 (treze) anos de idade</strong>. Caso você tenha entre 13 e 18 anos, declara possuir autorização prévia e expressa de seus pais ou responsáveis legais para utilizar o aplicativo e realizar eventuais aquisições por meio do Google Play.
+        </p>
+        <p class="muted">
+          Ao baixar, instalar, acessar ou utilizar o CineBlend, você declara ter lido, compreendido e concordado integralmente com estes Termos de Uso e com a Política de Privacidade. Caso não concorde com alguma disposição, solicitamos que não utilize o aplicativo.
+        </p>
       </section>
 
-      <article class="m3-card">
-        <section id="elegibilidade" class="policy-section">
-          <div class="sec-head">
-            <div class="sec-badge" aria-hidden="true">👤</div>
-            <h2>1. Elegibilidade e capacidade civil</h2>
+      <section id="servicos" class="policy-section">
+        <div class="sec-head">
+          <div class="sec-badge" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/><line x1="2" y1="7" x2="7" y2="7"/><line x1="2" y1="17" x2="7" y2="17"/><line x1="17" y1="17" x2="22" y2="17"/><line x1="17" y1="7" x2="22" y2="7"/>
+            </svg>
           </div>
-          <p>
-            O aplicativo <strong>CineBlend</strong> é destinado ao público geral a partir de <strong>13 (treze) anos de idade</strong>. Caso você tenha entre 13 e 18 anos, declara possuir autorização prévia e expressa de seus pais ou responsáveis legais para utilizar o aplicativo e realizar eventuais aquisições por meio do Google Play.
+          <h2>2. Objeto e natureza dos serviços</h2>
+        </div>
+        <p>
+          O CineBlend oferece uma experiência interativa voltada a amantes de filmes e séries, reunindo as seguintes funcionalidades principais:
+        </p>
+        <div class="info-grid">
+          <div class="info-tile">
+            <span class="label">Liquidificador Inteligente</span>
+            <span class="value">Cruzamento temático de duas produções audiovisuais para gerar recomendações que compartilham o mesmo DNA cinematográfico.</span>
+          </div>
+          <div class="info-tile magenta">
+            <span class="label">Catálogos do Brasil</span>
+            <span class="value">Filtro e indicação de disponibilidade nos principais streamings do Brasil (Netflix, Prime Video, Disney+, Max, Apple TV+, Globoplay, Paramount+ e Crunchyroll).</span>
+          </div>
+          <div class="info-tile violet">
+            <span class="label">Coleção Pessoal</span>
+            <span class="value">Organização de listas de <em>Assistidos</em> (com avaliações), <em>Lista de Desejos (Watchlist)</em> e <em>Não Gostei</em> para refinar resultados.</span>
+          </div>
+          <div class="info-tile">
+            <span class="label">Ficha Técnica e Elenco</span>
+            <span class="value">Consulta de sinopses, duração, avaliações, trailers e navegação pela filmografia de diretores e atores.</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="ia-gemini" class="policy-section">
+        <div class="sec-head">
+          <div class="sec-badge violet" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="8" width="18" height="12" rx="2"/><path d="M12 8V4"/><circle cx="12" cy="3" r="1"/><path d="M9 13v2M15 13v2"/>
+            </svg>
+          </div>
+          <h2>3. Recomendações por Inteligência Artificial (Google Gemini)</h2>
+        </div>
+        <p>
+          O CineBlend utiliza modelos de Inteligência Artificial generativa (<strong>Google Gemini API</strong>) para calcular afinidade estética, narrativa e temática entre títulos:
+        </p>
+        <ul>
+          <li><strong>Caráter consultivo e subjetivo:</strong> as sugestões são geradas algoritmicamente com base em afinidades temáticas e padrões de catálogo. Como o gosto cinematográfico é subjetivo, o CineBlend não garante que toda recomendação atenderá às expectativas individuais de cada usuário.</li>
+          <li><strong>Fornecimento "no estado em que se encontra" (AS-IS):</strong> os serviços de IA são oferecidos sem garantias expressas ou implícitas de infalibilidade, podendo apresentar variações inerentes à natureza probabilística dos modelos generativos.</li>
+        </ul>
+      </section>
+
+      <section id="ingressos" class="policy-section">
+        <div class="sec-head">
+          <div class="sec-badge cyan" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2M13 17v2M13 11v2"/>
+            </svg>
+          </div>
+          <h2>4. Economia de Ingressos (Tickets) e ciclo de 06:00 BRT</h2>
+        </div>
+        <p>
+          Para assegurar a viabilidade técnica e a sustentabilidade do processamento em nuvem com IA generativa, o aplicativo adota um sistema de ingressos virtuais (<em>Tickets</em>):
+        </p>
+
+        <div class="info-grid">
+          <div class="info-tile">
+            <span class="label">Plano Padrão (Gratuito)</span>
+            <span class="value">Até <strong>3 ingressos diários</strong> renovados às 06:00 BRT.</span>
+          </div>
+          <div class="info-tile magenta">
+            <span class="label">Plano Prime</span>
+            <span class="value">Até <strong>5 ingressos diários</strong> renovados às 06:00 BRT.</span>
+          </div>
+          <div class="info-tile violet">
+            <span class="label">Plano VIP</span>
+            <span class="value">Até <strong>10 ingressos diários</strong> renovados às 06:00 BRT.</span>
+          </div>
+        </div>
+
+        <h3>A. Tickets Diários (Renováveis)</h3>
+        <ul>
+          <li><strong>Renovação no ciclo das 06:00 BRT:</strong> os ingressos diários não são renovados à meia-noite civil, mas rigorosamente às <strong>06:00 AM (Horário Oficial de Brasília — America/Sao_Paulo)</strong>. Requisições feitas na madrugada pertencem ao ciclo anterior.</li>
+          <li><strong>Tetos e não-cumulatividade:</strong> os ingressos diários são recarregados até o limite do plano vigente. Ingressos diários não utilizados no ciclo de 24 horas não acumulam acima do teto máximo do plano.</li>
+        </ul>
+
+        <h3>B. Tickets Extras e Permanentes</h3>
+        <ul>
+          <li><strong>Ingressos adquiridos ou recompensados:</strong> ingressos obtidos via pacotes avulsos no Google Play ou conquistados assistindo a anúncios premiados (AdMob) são extras e <strong>nunca expiram</strong>, permanecendo em sua carteira até o consumo.</li>
+          <li><strong>Ordem de consumo:</strong> o sistema consome prioritariamente os tickets diários renováveis antes de debitar tickets extras permanentes.</li>
+        </ul>
+
+        <h3>C. Natureza Jurídica dos Ingressos Virtuais</h3>
+        <ul>
+          <li>Os ingressos são <strong>itens virtuais de uso estritamente recreativo</strong> dentro do aplicativo.</li>
+          <li>Não possuem valor monetário no mundo real, não são negociáveis, não podem ser transferidos entre contas e <strong>não são conversíveis ou resgatáveis em dinheiro</strong>.</li>
+        </ul>
+
+        <details class="tech-details">
+          <summary>
+            <span>Resumo operacional do ciclo de ingressos</span>
+            <svg class="icon chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="m6 9 6 6 6-6"/>
+            </svg>
+          </summary>
+          <div class="tech-details-body">
+            <div>&bull; <strong>Fuso de referência:</strong> <code>America/Sao_Paulo</code> (06:00 AM BRT).</div>
+            <div>&bull; <strong>Prioridade de débito:</strong> primeiro tickets diários do plano; depois tickets extras permanentes.</div>
+            <div>&bull; <strong>Validade dos extras:</strong> pacotes avulsos e recompensas AdMob SSV não expiram.</div>
+          </div>
+        </details>
+      </section>
+
+      <section id="assinaturas" class="policy-section">
+        <div class="sec-head">
+          <div class="sec-badge" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/>
+            </svg>
+          </div>
+          <h2>5. Planos de assinatura e pagamentos (Google Play Billing)</h2>
+        </div>
+        <p>
+          O CineBlend disponibiliza pacotes avulsos de ingressos e planos por assinatura mensal exclusivamente pelo sistema oficial de faturamento do Google Play:
+        </p>
+        <ul>
+          <li><strong>Intermediação segura:</strong> todas as compras avulsas e assinaturas (Planos Prime e VIP) são processadas exclusivamente pelo <strong>Google Play Billing</strong>. O CineBlend não coleta nem armazena dados de cartões de crédito ou credenciais bancárias.</li>
+          <li><strong>Renovação automática:</strong> salvo cancelamento prévio, as assinaturas são renovadas automaticamente ao final de cada ciclo mensal pelo valor vigente informado na loja.</li>
+          <li><strong>Gerenciamento e cancelamento:</strong> você pode cancelar ou alterar sua assinatura a qualquer momento em <em>Google Play Store &gt; Pagamentos e assinaturas &gt; Assinaturas</em>.</li>
+          <li><strong>Efeitos do cancelamento:</strong> ao cancelar a renovação, você mantém os benefícios do plano até o término do período já faturado.</li>
+          <li><strong>Direito de arrependimento, reembolsos e estornos:</strong> em conformidade com o Código de Defesa do Consumidor (Lei nº 8.078/1990) e as diretrizes do Google Play, solicitações de reembolso são processadas diretamente pelos canais do Google Play. Em caso de estorno (<em>voided purchase</em>) de pacotes avulsos, os ingressos correspondentes são debitados automaticamente do saldo — caso já tenham sido consumidos, a conta pode ficar temporariamente suspensa até regularização.</li>
+        </ul>
+      </section>
+
+      <section id="conduta" class="policy-section">
+        <div class="sec-head">
+          <div class="sec-badge violet" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/>
+            </svg>
+          </div>
+          <h2>6. Conduta do usuário e diretrizes anti-fraude</h2>
+        </div>
+        <p>Ao utilizar o CineBlend, você se compromete a agir de boa-fé. É expressamente proibido:</p>
+        <ul class="rule-list">
+          <li class="accent-cyan"><strong>Fraude de cotas diárias:</strong> burlar ou tentar contornar o limite de ingressos gratuitos por meio de emuladores, adulteração de identificadores de dispositivo (como clonagem de <code>androidId</code>) ou criação massiva de contas anônimas no mesmo aparelho.</li>
+          <li><strong>Adulteração de cliente ou recompensas:</strong> utilizar aplicativos modificados (<em>modded APKs</em>), injeção de memória, proxies manipulados ou tentar forjar webhooks de anúncios premiados (AdMob SSV) e recibos de compra.</li>
+          <li class="accent-violet"><strong>Engenharia reversa:</strong> descompilar, desmontar ou tentar extrair chaves de API, prompts e códigos proprietários do aplicativo ou de suas Cloud Functions.</li>
+          <li class="accent-cyan"><strong>Abuso de infraestrutura:</strong> executar varreduras automatizadas, scripts abusivos ou ataques de negação de serviço (DDoS) contra nossos servidores.</li>
+        </ul>
+        <div class="callout-box">
+          <strong>Penalidades:</strong> a violação destas regras poderá resultar no bloqueio imediato do dispositivo ou encerramento definitivo da conta, com anulação dos ingressos obtidos de forma fraudulenta e adoção das medidas legais cabíveis.
+        </div>
+      </section>
+
+      <section id="propriedade" class="policy-section">
+        <div class="sec-head">
+          <div class="sec-badge cyan" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/><path d="M14.83 14.83a4 4 0 1 1 0-5.66"/>
+            </svg>
+          </div>
+          <h2>7. Propriedade intelectual e ausência de hospedagem</h2>
+        </div>
+        <div class="callout-box" style="margin-top: 0; margin-bottom: 14px;">
+          <strong>Importante:</strong> o <strong>CineBlend NÃO é um serviço de streaming de vídeo</strong>. O aplicativo não hospeda, não reproduz, não decodifica e não fornece links piratas de filmes ou séries. Todos os atalhos direcionam exclusivamente às plataformas oficiais no Brasil.
+        </div>
+
+        <h3>A. CineBlend e Código-Fonte</h3>
+        <p>
+          A marca CineBlend, identidade visual neon, telas, logotipos, ilustrações, código-fonte Kotlin/Compose e scripts de backend são de propriedade exclusiva de <strong>Rafael Sales Lins</strong>, protegidos pelas leis de direitos autorais e propriedade intelectual.
+        </p>
+
+        <h3>B. Marcas de Terceiros</h3>
+        <p>
+          Marcas comerciais, nomes de serviços de streaming (Netflix, Prime Video, Disney+, Max, Apple TV+, Globoplay, Paramount+, Crunchyroll) e títulos de obras pertencem exclusivamente aos seus respectivos detentores de direitos, sendo citados estritamente com finalidade referencial e informativa.
+        </p>
+
+        <h3>C. Atribuição à Base de Dados TMDB</h3>
+        <p>
+          Os metadados descritivos e imagens de filmes e séries são fornecidos pela plataforma The Movie Database (TMDB). <em>Este produto utiliza a API do TMDB, mas não é endossado nem certificado pelo TMDB.</em>
+        </p>
+      </section>
+
+      <section id="terceiros" class="policy-section">
+        <div class="sec-head">
+          <div class="sec-badge" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+            </svg>
+          </div>
+          <h2>8. Links e serviços de terceiros</h2>
+        </div>
+        <p>
+          O CineBlend inclui rotas inteligentes que abrem trailers no <strong>YouTube</strong> ou <em>deep links</em> direcionados aos catálogos oficiais dos serviços de streaming:
+        </p>
+        <ul>
+          <li>O CineBlend não controla a permanência ou rotatividade dos títulos nos catálogos externos, pois distribuidoras e plataformas alteram seus licenciamentos sem aviso prévio.</li>
+          <li>A contratação de assinaturas ou aluguel/compra digital em plataformas de streaming constitui relação contratual autônoma entre você e o respectivo serviço.</li>
+        </ul>
+      </section>
+
+      <section id="responsabilidade" class="policy-section">
+        <div class="sec-head">
+          <div class="sec-badge violet" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/>
+            </svg>
+          </div>
+          <h2>9. Limitação de responsabilidade</h2>
+        </div>
+        <p>Na extensão máxima permitida pela legislação brasileira aplicável, o desenvolvedor não se responsabiliza por:</p>
+        <ul>
+          <li>Interrupções temporárias decorrentes de manutenções programadas ou indisponibilidades em serviços essenciais de terceiros (Google Cloud Platform, Firebase, Google Gemini, TMDB, AdMob ou Google Play).</li>
+          <li>Instabilidades de rede do dispositivo do usuário ou incompatibilidades causadas por versões modificadas do Android (ROMs customizadas ou dispositivos com <em>root</em>).</li>
+          <li>Danos indiretos, incidentais ou punitivos decorrentes do uso ou da impossibilidade temporária de acesso ao aplicativo.</li>
+        </ul>
+      </section>
+
+      <section id="exclusao" class="policy-section">
+        <div class="sec-head">
+          <div class="sec-badge cyan" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 6h18"/><path d="M19 6v14c0 1-1 2-2 2H7c-1 0-2-1-2-2V6"/><path d="M8 6V4c0-1 1-2 2-2h4c1 0 2 1 2 2v2"/>
+            </svg>
+          </div>
+          <h2>10. Exclusão de conta e rescisão</h2>
+        </div>
+        <p>
+          Você pode encerrar o uso do aplicativo a qualquer momento desinstalando-o ou solicitando a exclusão definitiva de sua conta diretamente em <em>Configurações &gt; Gerenciamento de Conta &gt; Excluir minha conta e dados</em>.
+        </p>
+        <p class="muted">
+          Em conformidade com as regras do Robô Faxineiro descritas na <a href="https://rafaelblack92-design.github.io/privacidade_CineBlend/">Política de Privacidade</a>, contas anônimas inativas por mais de <strong>90 dias</strong> sem assinatura ativa, saldo extra ou histórico de compras são removidas automaticamente.
+        </p>
+      </section>
+
+      <section id="alteracoes" class="policy-section">
+        <div class="sec-head">
+          <div class="sec-badge" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+            </svg>
+          </div>
+          <h2>11. Alterações nestes Termos de Uso</h2>
+        </div>
+        <p>
+          Estes Termos de Uso podem ser atualizados periodicamente para acompanhar evoluções funcionais do CineBlend ou novas exigências legais. A data da última atualização estará sempre visível no topo desta página. A continuidade do uso do aplicativo após a publicação de atualizações representa concordância com os novos termos.
+        </p>
+      </section>
+
+      <section id="legislacao" class="policy-section">
+        <div class="sec-head">
+          <div class="sec-badge violet" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/>
+            </svg>
+          </div>
+          <h2>12. Legislação aplicável e foro</h2>
+        </div>
+        <p>
+          Estes Termos de Uso são regidos e interpretados segundo as leis da <strong>República Federativa do Brasil</strong>, em consonância com o Marco Civil da Internet (Lei nº 12.965/2014), o Código de Defesa do Consumidor (Lei nº 8.078/1990) e a Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018). Fica eleito o foro do domicílio do usuário para dirimir eventuais controvérsias oriundas deste instrumento.
+        </p>
+      </section>
+
+      <section id="contato" class="policy-section">
+        <div class="sec-head">
+          <div class="sec-badge" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+            </svg>
+          </div>
+          <h2>13. Canais de contato e suporte oficial</h2>
+        </div>
+        <p>
+          Em caso de dúvidas sobre estes Termos de Uso, esclarecimentos operacionais ou solicitações de suporte relacionados ao <strong>CineBlend</strong>, entre em contato pelo nosso canal oficial:
+        </p>
+        <div class="contact-card">
+          <p><strong>Aplicativo:</strong> CineBlend (Android — Versão 1.0)</p>
+          <p><strong>Desenvolvedor:</strong> Rafael Sales Lins</p>
+          <p><strong>Localização:</strong> Brasil</p>
+          <div class="contact-actions">
+            <a class="btn-email" href="mailto:suportelinsrafa@gmail.com?subject=%5BCineBlend%5D%20D%C3%BAvida%20sobre%20Termos%20de%20Uso&amp;body=Ol%C3%A1%2C%20equipe%20CineBlend!%0A%0A%5BEscreva%20sua%20d%C3%BAvida%20ou%20solicita%C3%A7%C3%A3o%20aqui%5D%0A%0A---%20Informa%C3%A7%C3%B5es%20do%20Aplicativo%20---%0AAplicativo%3A%20CineBlend%20(Android)%0AVers%C3%A3o%3A%201.0%0A---------------------------------">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+              </svg>
+              suportelinsrafa@gmail.com
+            </a>
+            <button type="button" class="btn-copy-inline" id="copyEmailCard">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+              </svg>
+              Copiar endereço
+            </button>
+          </div>
+          <p class="contact-hint">
+            Ao clicar no botão acima, seu aplicativo de e-mail será aberto com o assunto e as informações do CineBlend preenchidos para agilizar o atendimento.
           </p>
-          <p class="muted">
-            Ao baixar, instalar, acessar ou utilizar o CineBlend, você declara ter lido, compreendido e concordado integralmente com estes Termos de Uso e com a Política de Privacidade. Caso não concorde com alguma disposição, solicitamos que não utilize o aplicativo.
-          </p>
-        </section>
-
-        <section id="servicos" class="policy-section">
-          <div class="sec-head">
-            <div class="sec-badge magenta" aria-hidden="true">🎬</div>
-            <h2>2. Objeto e natureza dos serviços</h2>
-          </div>
-          <p>
-            O CineBlend oferece uma experiência interativa voltada a amantes de filmes e séries, reunindo as seguintes funcionalidades principais:
-          </p>
-          <div class="info-grid">
-            <div class="info-tile">
-              <span class="label">Liquidificador Inteligente</span>
-              <span class="value">Cruzamento temático de duas produções audiovisuais para gerar recomendações que compartilham o mesmo DNA cinematográfico.</span>
-            </div>
-            <div class="info-tile magenta">
-              <span class="label">Catálogos do Brasil</span>
-              <span class="value">Filtro e indicação de disponibilidade nos principais streamings do Brasil (Netflix, Prime Video, Disney+, Max, Apple TV+, Globoplay, Paramount+ e Crunchyroll).</span>
-            </div>
-            <div class="info-tile violet">
-              <span class="label">Coleção Pessoal</span>
-              <span class="value">Organização de listas de <em>Assistidos</em> (com avaliações), <em>Lista de Desejos (Watchlist)</em> e <em>Não Gostei</em> para refinar resultados.</span>
-            </div>
-            <div class="info-tile">
-              <span class="label">Ficha Técnica e Elenco</span>
-              <span class="value">Consulta de sinopses, duração, avaliações, trailers e navegação pela filmografia de diretores e atores.</span>
-            </div>
-          </div>
-        </section>
-
-        <section id="ia-gemini" class="policy-section">
-          <div class="sec-head">
-            <div class="sec-badge violet" aria-hidden="true">🤖</div>
-            <h2>3. Recomendações por Inteligência Artificial (Google Gemini)</h2>
-          </div>
-          <p>
-            O CineBlend utiliza modelos de Inteligência Artificial generativa (<strong>Google Gemini API</strong>) para calcular afinidade estética, narrativa e temática entre títulos:
-          </p>
-          <ul>
-            <li><strong>Caráter consultivo e subjetivo:</strong> as sugestões são geradas algoritmicamente com base em afinidades temáticas e padrões de catálogo. Como o gosto cinematográfico é subjetivo, o CineBlend não garante que toda recomendação atenderá às expectativas individuais de cada usuário.</li>
-            <li><strong>Fornecimento "no estado em que se encontra" (AS-IS):</strong> os serviços de IA são oferecidos sem garantias expressas ou implícitas de infalibilidade, podendo apresentar variações inerentes à natureza probabilística dos modelos generativos.</li>
-          </ul>
-        </section>
-
-        <section id="ingressos" class="policy-section">
-          <div class="sec-head">
-            <div class="sec-badge" aria-hidden="true">🎟️</div>
-            <h2>4. Economia de Ingressos (Tickets) e ciclo de 06:00 BRT</h2>
-          </div>
-          <p>
-            Para assegurar a viabilidade técnica e a sustentabilidade do processamento em nuvem com IA generativa, o aplicativo adota um sistema de ingressos virtuais (<em>Tickets</em>):
-          </p>
-
-          <div class="info-grid">
-            <div class="info-tile">
-              <span class="label">Plano Padrão (Gratuito)</span>
-              <span class="value">Até <strong>3 ingressos diários</strong> renovados às 06:00 BRT.</span>
-            </div>
-            <div class="info-tile magenta">
-              <span class="label">Plano Prime</span>
-              <span class="value">Até <strong>5 ingressos diários</strong> renovados às 06:00 BRT.</span>
-            </div>
-            <div class="info-tile violet">
-              <span class="label">Plano VIP</span>
-              <span class="value">Até <strong>10 ingressos diários</strong> renovados às 06:00 BRT.</span>
-            </div>
-          </div>
-
-          <h3>A. Tickets Diários (Renováveis)</h3>
-          <ul>
-            <li><strong>Renovação no ciclo das 06:00 BRT:</strong> os ingressos diários não são renovados à meia-noite civil, mas rigorosamente às <strong>06:00 AM (Horário Oficial de Brasília — America/Sao_Paulo)</strong>. Requisições feitas na madrugada pertencem ao ciclo anterior.</li>
-            <li><strong>Tetos e não-cumulatividade:</strong> os ingressos diários são recarregados até o limite do plano vigente. Ingressos diários não utilizados no ciclo de 24 horas não acumulam acima do teto máximo do plano.</li>
-          </ul>
-
-          <h3>B. Tickets Extras e Permanentes</h3>
-          <ul>
-            <li><strong>Ingressos adquiridos ou recompensados:</strong> ingressos obtidos via pacotes avulsos no Google Play ou conquistados assistindo a anúncios premiados (AdMob) são extras e <strong>nunca expiram</strong>, permanecendo em sua carteira até o consumo.</li>
-            <li><strong>Ordem de consumo:</strong> o sistema consome prioritariamente os tickets diários renováveis antes de debitar tickets extras permanentes.</li>
-          </ul>
-
-          <h3>C. Natureza Jurídica dos Ingressos Virtuais</h3>
-          <ul>
-            <li>Os ingressos são <strong>itens virtuais de uso estritamente recreativo</strong> dentro do aplicativo.</li>
-            <li>Não possuem valor monetário no mundo real, não são negociáveis, não podem ser transferidos entre contas e <strong>não são conversíveis ou resgatáveis em dinheiro</strong>.</li>
-          </ul>
-        </section>
-
-        <section id="assinaturas" class="policy-section">
-          <div class="sec-head">
-            <div class="sec-badge magenta" aria-hidden="true">💳</div>
-            <h2>5. Planos de assinatura e pagamentos (Google Play Billing)</h2>
-          </div>
-          <p>
-            O CineBlend disponibiliza pacotes avulsos de ingressos e planos por assinatura mensal exclusivamente pelo sistema oficial de faturamento do Google Play:
-          </p>
-          <ul>
-            <li><strong>Intermediação segura:</strong> todas as compras avulsas e assinaturas (Planos Prime e VIP) são processadas exclusivamente pelo <strong>Google Play Billing</strong>. O CineBlend não coleta nem armazena dados de cartões de crédito ou credenciais bancárias.</li>
-            <li><strong>Renovação automática:</strong> salvo cancelamento prévio, as assinaturas são renovadas automaticamente ao final de cada ciclo mensal pelo valor vigente informado na loja.</li>
-            <li><strong>Gerenciamento e cancelamento:</strong> você pode cancelar ou alterar sua assinatura a qualquer momento em <em>Google Play Store &gt; Pagamentos e assinaturas &gt; Assinaturas</em>.</li>
-            <li><strong>Efeitos do cancelamento:</strong> ao cancelar a renovação, você mantém os benefícios do plano até o término do período já faturado.</li>
-            <li><strong>Direito de arrependimento, reembolsos e estornos:</strong> em conformidade com o Código de Defesa do Consumidor (Lei nº 8.078/1990) e as diretrizes do Google Play, solicitações de reembolso são processadas diretamente pelos canais do Google Play. Em caso de estorno (<em>voided purchase</em>) de pacotes avulsos, os ingressos correspondentes são debitados automaticamente do saldo — caso já tenham sido consumidos, a conta pode ficar temporariamente suspensa até regularização.</li>
-          </ul>
-        </section>
-
-        <section id="conduta" class="policy-section">
-          <div class="sec-head">
-            <div class="sec-badge violet" aria-hidden="true">🛡️</div>
-            <h2>6. Conduta do usuário e diretrizes anti-fraude</h2>
-          </div>
-          <p>Ao utilizar o CineBlend, você se compromete a agir de boa-fé. É expressamente proibido:</p>
-          <ul class="rule-list">
-            <li><strong>Fraude de cotas diárias:</strong> burlar ou tentar contornar o limite de ingressos gratuitos por meio de emuladores, adulteração de identificadores de dispositivo (como clonagem de <code>androidId</code>) ou criação massiva de contas anônimas no mesmo aparelho.</li>
-            <li class="accent-magenta"><strong>Adulteração de cliente ou recompensas:</strong> utilizar aplicativos modificados (<em>modded APKs</em>), injeção de memória, proxies manipulados ou tentar forjar webhooks de anúncios premiados (AdMob SSV) e recibos de compra.</li>
-            <li class="accent-violet"><strong>Engenharia reversa:</strong> descompilar, desmontar ou tentar extrair chaves de API, prompts e códigos proprietários do aplicativo ou de suas Cloud Functions.</li>
-            <li><strong>Abuso de infraestrutura:</strong> executar varreduras automatizadas, scripts abusivos ou ataques de negação de serviço (DDoS) contra nossos servidores.</li>
-          </ul>
-          <div class="callout-box">
-            <strong>Penalidades:</strong> a violação destas regras poderá resultar no bloqueio imediato do dispositivo ou encerramento definitivo da conta, com anulação dos ingressos obtidos de forma fraudulenta e adoção das medidas legais cabíveis.
-          </div>
-        </section>
-
-        <section id="propriedade" class="policy-section">
-          <div class="sec-head">
-            <div class="sec-badge" aria-hidden="true">©️</div>
-            <h2>7. Propriedade intelectual e ausência de hospedagem</h2>
-          </div>
-          <div class="callout-box" style="margin-top: 0; margin-bottom: 14px;">
-            <strong>Importante:</strong> o <strong>CineBlend NÃO é um serviço de streaming de vídeo</strong>. O aplicativo não hospeda, não reproduz, não decodifica e não fornece links piratas de filmes ou séries. Todos os atalhos direcionam exclusivamente às plataformas oficiais no Brasil.
-          </div>
-
-          <h3>A. CineBlend e Código-Fonte</h3>
-          <p>
-            A marca CineBlend, identidade visual neon, telas, logotipos, ilustrações, código-fonte Kotlin/Compose e scripts de backend são de propriedade exclusiva de <strong>Rafael Sales Lins</strong>, protegidos pelas leis de direitos autorais e propriedade intelectual.
-          </p>
-
-          <h3>B. Marcas de Terceiros</h3>
-          <p>
-            Marcas comerciais, nomes de serviços de streaming (Netflix, Prime Video, Disney+, Max, Apple TV+, Globoplay, Paramount+, Crunchyroll) e títulos de obras pertencem exclusivamente aos seus respectivos detentores de direitos, sendo citados estritamente com finalidade referencial e informativa.
-          </p>
-
-          <h3>C. Atribuição à Base de Dados TMDB</h3>
-          <p>
-            Os metadados descritivos e imagens de filmes e séries são fornecidos pela plataforma The Movie Database (TMDB). <em>Este produto utiliza a API do TMDB, mas não é endossado nem certificado pelo TMDB.</em>
-          </p>
-        </section>
-
-        <section id="terceiros" class="policy-section">
-          <div class="sec-head">
-            <div class="sec-badge magenta" aria-hidden="true">🌐</div>
-            <h2>8. Links e serviços de terceiros</h2>
-          </div>
-          <p>
-            O CineBlend inclui rotas inteligentes que abrem trailers no <strong>YouTube</strong> ou <em>deep links</em> direcionados aos catálogos oficiais dos serviços de streaming:
-          </p>
-          <ul>
-            <li>O CineBlend não controla a permanência ou rotatividade dos títulos nos catálogos externos, pois distribuidoras e plataformas alteram seus licenciamentos sem aviso prévio.</li>
-            <li>A contratação de assinaturas ou aluguel/compra digital em plataformas de streaming constitui relação contratual autônoma entre você e o respectivo serviço.</li>
-          </ul>
-        </section>
-
-        <section id="responsabilidade" class="policy-section">
-          <div class="sec-head">
-            <div class="sec-badge violet" aria-hidden="true">⚠️</div>
-            <h2>9. Limitação de responsabilidade</h2>
-          </div>
-          <p>Na extensão máxima permitida pela legislação brasileira aplicável, o desenvolvedor não se responsabiliza por:</p>
-          <ul>
-            <li>Interrupções temporárias decorrentes de manutenções programadas ou indisponibilidades em serviços essenciais de terceiros (Google Cloud Platform, Firebase, Google Gemini, TMDB, AdMob ou Google Play).</li>
-            <li>Instabilidades de rede do dispositivo do usuário ou incompatibilidades causadas por versões modificadas do Android (ROMs customizadas ou dispositivos com <em>root</em>).</li>
-            <li>Danos indiretos, incidentais ou punitivos decorrentes do uso ou da impossibilidade temporária de acesso ao aplicativo.</li>
-          </ul>
-        </section>
-
-        <section id="exclusao" class="policy-section">
-          <div class="sec-head">
-            <div class="sec-badge" aria-hidden="true">🗑️</div>
-            <h2>10. Exclusão de conta e rescisão</h2>
-          </div>
-          <p>
-            Você pode encerrar o uso do aplicativo a qualquer momento desinstalando-o ou solicitando a exclusão definitiva de sua conta diretamente em <em>Configurações &gt; Gerenciamento de Conta &gt; Excluir minha conta e dados</em>.
-          </p>
-          <p class="muted">
-            Em conformidade com as regras do Robô Faxineiro descritas na <a href="https://rafaelblack92-design.github.io/privacidade_CineBlend/">Política de Privacidade</a>, contas anônimas inativas por mais de <strong>90 dias</strong> sem assinatura ativa, saldo extra ou histórico de compras são removidas automaticamente.
-          </p>
-        </section>
-
-        <section id="alteracoes" class="policy-section">
-          <div class="sec-head">
-            <div class="sec-badge magenta" aria-hidden="true">📝</div>
-            <h2>11. Alterações nestes Termos de Uso</h2>
-          </div>
-          <p>
-            Estes Termos de Uso podem ser atualizados periodicamente para acompanhar evoluções funcionais do CineBlend ou novas exigências legais. A data da última atualização estará sempre visível no topo desta página. A continuidade do uso do aplicativo após a publicação de atualizações representa concordância com os novos termos.
-          </p>
-        </section>
-
-        <section id="legislacao" class="policy-section">
-          <div class="sec-head">
-            <div class="sec-badge violet" aria-hidden="true">⚖️</div>
-            <h2>12. Legislação aplicável e foro</h2>
-          </div>
-          <p>
-            Estes Termos de Uso são regidos e interpretados segundo as leis da <strong>República Federativa do Brasil</strong>, em consonância com o Marco Civil da Internet (Lei nº 12.965/2014), o Código de Defesa do Consumidor (Lei nº 8.078/1990) e a Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018). Fica eleito o foro do domicílio do usuário para dirimir eventuais controvérsias oriundas deste instrumento.
-          </p>
-        </section>
-
-        <section id="contato" class="policy-section">
-          <div class="sec-head">
-            <div class="sec-badge" aria-hidden="true">✉️</div>
-            <h2>13. Canais de contato e suporte oficial</h2>
-          </div>
-          <p>
-            Em caso de dúvidas sobre estes Termos de Uso, esclarecimentos operacionais ou solicitações de suporte relacionados ao <strong>CineBlend</strong>, entre em contato pelo nosso canal oficial:
-          </p>
-          <div class="contact-card">
-            <p><strong>Aplicativo:</strong> CineBlend (Android — Versão 1.0)</p>
-            <p><strong>Desenvolvedor:</strong> Rafael Sales Lins</p>
-            <p><strong>Localização:</strong> Brasil</p>
-            <div>
-              <a class="btn-email" href="mailto:suportelinsrafa@gmail.com?subject=%5BCineBlend%5D%20D%C3%BAvida%20sobre%20Termos%20de%20Uso&amp;body=Ol%C3%A1%2C%20equipe%20CineBlend!%0A%0A%5BEscreva%20sua%20d%C3%BAvida%20ou%20solicita%C3%A7%C3%A3o%20aqui%5D%0A%0A---%20Informa%C3%A7%C3%B5es%20do%20Aplicativo%20---%0AAplicativo%3A%20CineBlend%20(Android)%0AVers%C3%A3o%3A%201.0%0A---------------------------------">
-                ✉️ suportelinsrafa@gmail.com
-              </a>
-            </div>
-            <p class="contact-hint">
-              Ao clicar no botão acima, seu aplicativo de e-mail será aberto com o assunto e as informações do CineBlend preenchidos para agilizar o atendimento.
-            </p>
-          </div>
-        </section>
-      </article>
-    </div>
+        </div>
+      </section>
+    </article>
   </main>
 
   <footer>
-    <p class="footer-nav">
-      <a href="https://rafaelblack92-design.github.io/privacidade_CineBlend/">&larr; 🛡️ Política de Privacidade</a> &bull;
-      <span>📜 Termos de Uso (Atual)</span>
-    </p>
+    <div class="footer-nav">
+      <a href="https://rafaelblack92-design.github.io/privacidade_CineBlend/">&larr; Ir para Política de Privacidade</a>
+      <span>&bull;</span>
+      <span class="footer-current">Você está em: Termos de Uso</span>
+    </div>
     <p>&copy; 2026 CineBlend — Desenvolvido por Rafael Sales Lins. Todos os direitos reservados.</p>
   </footer>
 
   <button type="button" class="back-to-top" id="backToTop" aria-label="Voltar ao topo" title="Voltar ao topo">
-    &#8593;
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="m18 15-6-6-6 6"/>
+    </svg>
   </button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    E-mail copiado: suportelinsrafa@gmail.com
+  </div>
 
   <script>
     (function () {
-      const backToTop = document.getElementById("backToTop");
+      const root = document.documentElement;
+      const themeBtn = document.getElementById("themeToggle");
+      const themeIcon = document.getElementById("themeIcon");
+      const themeLabel = document.getElementById("themeLabel");
 
-      function toggleBackToTop() {
-        if (window.scrollY > 320) {
-          backToTop.classList.add("visible");
+      const SUN_SVG = '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>';
+      const MOON_SVG = '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+
+      function isLightNow() {
+        return root.getAttribute("data-theme") === "light";
+      }
+
+      function syncThemeButton() {
+        const light = isLightNow();
+        themeIcon.innerHTML = light ? MOON_SVG : SUN_SVG;
+        themeLabel.textContent = light ? "Escuro" : "Claro";
+      }
+
+      themeBtn.addEventListener("click", function () {
+        root.setAttribute("data-theme", isLightNow() ? "dark" : "light");
+        syncThemeButton();
+      });
+
+      syncThemeButton();
+
+      /* Copiar e-mail e imprimir PDF */
+      const EMAIL = "suportelinsrafa@gmail.com";
+      const toast = document.getElementById("toast");
+      let toastTimer = null;
+
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add("visible");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toast.classList.remove("visible");
+        }, 2500);
+      }
+
+      function copySupportEmail() {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(EMAIL).then(function () {
+            showToast("E-mail copiado: " + EMAIL);
+          }).catch(function () {
+            fallbackCopy();
+          });
         } else {
-          backToTop.classList.remove("visible");
+          fallbackCopy();
         }
+      }
+
+      function fallbackCopy() {
+        const area = document.createElement("textarea");
+        area.value = EMAIL;
+        area.setAttribute("readonly", "");
+        area.style.position = "fixed";
+        area.style.opacity = "0";
+        document.body.appendChild(area);
+        area.select();
+        try {
+          document.execCommand("copy");
+          showToast("E-mail copiado: " + EMAIL);
+        } catch (e) {
+          showToast("Suporte: " + EMAIL);
+        }
+        document.body.removeChild(area);
+      }
+
+      document.getElementById("copyEmailTop").addEventListener("click", copySupportEmail);
+      document.getElementById("copyEmailCard").addEventListener("click", copySupportEmail);
+      document.getElementById("printPageBtn").addEventListener("click", function () {
+        window.print();
+      });
+
+      /* Progresso de leitura, Voltar ao topo e Scrollspy na sidebar + chips mobile */
+      const progressBar = document.getElementById("readingProgress");
+      const backToTop = document.getElementById("backToTop");
+      const sections = Array.from(document.querySelectorAll("section.policy-section[id]"));
+      const sideLinks = Array.from(document.querySelectorAll("#sidebarNav a"));
+      const mobileLinks = Array.from(document.querySelectorAll("#mobileToc a"));
+      const mobileTocScroll = document.getElementById("mobileToc");
+
+      function setActiveSection(id) {
+        sideLinks.forEach(function (link) {
+          const match = link.getAttribute("href") === "#" + id;
+          link.classList.toggle("active", match);
+          if (match) {
+            link.setAttribute("aria-current", "location");
+          } else {
+            link.removeAttribute("aria-current");
+          }
+        });
+
+        mobileLinks.forEach(function (link) {
+          const match = link.getAttribute("href") === "#" + id;
+          link.classList.toggle("active", match);
+          if (match && mobileTocScroll && mobileTocScroll.offsetParent !== null) {
+            const targetLeft = link.offsetLeft - (mobileTocScroll.clientWidth - link.offsetWidth) / 2;
+            mobileTocScroll.scrollTo({ left: Math.max(0, targetLeft), behavior: "smooth" });
+          }
+        });
+      }
+
+      function updateOnScroll() {
+        const scrollTop = window.scrollY;
+        const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = maxScroll > 0 ? Math.min(100, Math.max(0, (scrollTop / maxScroll) * 100)) : 0;
+        progressBar.style.width = pct.toFixed(1) + "%";
+
+        backToTop.classList.toggle("visible", scrollTop > 320);
+
+        if (window.innerHeight + scrollTop >= document.documentElement.scrollHeight - 16) {
+          setActiveSection(sections[sections.length - 1].id);
+          return;
+        }
+
+        const offset = 155;
+        let currentId = sections[0].id;
+        for (let i = 0; i < sections.length; i++) {
+          if (sections[i].getBoundingClientRect().top <= offset) {
+            currentId = sections[i].id;
+          }
+        }
+        setActiveSection(currentId);
       }
 
       backToTop.addEventListener("click", function () {
         window.scrollTo({ top: 0, behavior: "smooth" });
       });
 
-      window.addEventListener("scroll", toggleBackToTop, { passive: true });
-      toggleBackToTop();
+      window.addEventListener("scroll", updateOnScroll, { passive: true });
+      window.addEventListener("resize", updateOnScroll, { passive: true });
+      updateOnScroll();
     })();
   </script>
 </body>
